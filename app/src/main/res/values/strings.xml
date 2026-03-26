@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Example</string>
+    <string name="scan">เริ่มสแกนอุปกรณ์</string>
+    <string name="reset">รีเซ็ต</string>
+    <string name="rrate">อัตราการส่งข้อมูล</string>
+    <string name="bandwidth">แบนด์วิดท์</string>
+    <string name="reference">มุมอ้างอิง</string>
+    <string name="magstart">เริ่มปรับเทียบสนามแม่เหล็ก</string>
+    <string name="magstop">จบการปรับเทียบสนามแม่เหล็ก</string>
+    <string name="start_recording">เริ่มบันทึก</string>
+</resources>
